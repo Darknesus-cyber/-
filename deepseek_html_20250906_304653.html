@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 причин почему я люблю Карину</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Фоновое изображение */
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), 
+                        url('https://sun9-26.userapi.com/s/v1/ig2/l2V0c2ytMy2uCQuA0FJ5uEYAL9pkk3GPo77OoWwXIC3O9UvoIRHu8i9eYRq4_j3kPGRgvhnGrrCp2hHQQw-A8J6Q.jpg?quality=95&as=32x48,48x72,72x108,108x162,160x241,240x361,360x541,480x722,540x812,640x962,720x1083,1080x1624&from=bu&cs=1080x0') no-repeat center center fixed;
+            background-size: cover;
+        }
+        
+        .container {
+            max-width: 800px;
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            border: 1px solid rgba(255, 105, 180, 0.3);
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(90deg, rgba(255, 105, 180, 0.8), rgba(199, 21, 133, 0.8));
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .heart {
+            color: #ff69b4;
+            display: inline-block;
+            margin: 0 5px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+        
+        .reasons-container {
+            padding: 30px;
+            max-height: 60vh;
+            overflow-y: auto;
+        }
+        
+        .reasons-list {
+            list-style-type: none;
+            counter-reset: reason-counter;
+        }
+        
+        .reason {
+            padding: 15px 15px 15px 60px;
+            margin-bottom: 15px;
+            background: rgba(30, 30, 30, 0.7);
+            border-radius: 10px;
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 4px solid #ff69b4;
+        }
+        
+        .reason:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            background: rgba(40, 40, 40, 0.8);
+        }
+        
+        .reason::before {
+            counter-increment: reason-counter;
+            content: counter(reason-counter);
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #ff69b4;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border-top: 1px solid rgba(255, 105, 180, 0.3);
+            color: #ffb6c1;
+            font-style: italic;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* Стилизация скроллбара */
+        .reasons-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .reasons-container::-webkit-scrollbar-track {
+            background: rgba(241, 241, 241, 0.1);
+            border-radius: 10px;
+        }
+        
+        .reasons-container::-webkit-scrollbar-thumb {
+            background: #ff69b4;
+            border-radius: 10px;
+        }
+        
+        .reasons-container::-webkit-scrollbar-thumb:hover {
+            background: #df5e9a;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .reason {
+                padding: 12px 12px 12px 50px;
+            }
+            
+            .reason::before {
+                width: 25px;
+                height: 25px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Карине <span class="heart">❤</span></h1>
+            <p class="subtitle">30 причин почему ты мне нравишься</p>
+        </header>
+        
+        <div class="reasons-container">
+            <ol class="reasons-list">
+                <li class="reason">Твоя улыбка, которая делает мой день светлее</li>
+                <li class="reason">Твой невероятно красивый взгляд</li>
+                <li class="reason">Твоё чувство юмора и умение смешить меня</li>
+                <li class="reason">Твоя забота обо мне</li>
+                <li class="reason">Твоя способность слушать и понимать</li>
+                <li class="reason">Твоя доброта к окружающим</li>
+                <li class="reason">Твоя целеустремлённость</li>
+                <li class="reason">Твоя любовь к жизни</li>
+                <li class="reason">Твоя неповторимая индивидуальность</li>
+                <li class="reason">Твоя поддержка в трудные моменты</li>
+                <li class="reason">Твоя способность вдохновлять меня</li>
+                <li class="reason">Твоя искренность и честность</li>
+                <li class="reason">Твоя любовь к приключениям</li>
+                <li class="reason">Твоя непредсказуемость</li>
+                <li class="reason">Твоя страстность во всём</li>
+                <li class="reason">Твоя нежность</li>
+                <li class="reason">Твоя умение создавать уют</li>
+                <li class="reason">Твоя красота, которая видна и внутри и снаружи</li>
+                <li class="reason">Твоя способность быть собой</li>
+                <li class="reason">Твоя любовь к маленьким радостям жизни</li>
+                <li class="reason">Твоя увлечённость своими интересами</li>
+                <li class="reason">Твоя смелость в принятии решений</li>
+                <li class="reason">Твоя способность удивлять</li>
+                <li class="reason">Твоя открытость новому</li>
+                <li class="reason">Твоя неповторимая энергетика</li>
+                <li class="reason">Твоя способность находить выход из сложных ситуаций</li>
+                <li class="reason">Твоя любовь к природе</li>
+                <li class="reason">Твоя грация и изящество</li>
+                <li class="reason">Твоя способность делать обычные дни особенными</li>
+                <li class="reason">Ты просто есть, и это делает меня счастливым</li>
+            </ol>
+        </div>
+        
+        <footer>
+            <p>С любовью, для самой особенной девушки</p>
+        </footer>
+    </div>
+</body>
+</html>
